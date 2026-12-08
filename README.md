@@ -21,7 +21,7 @@ Gain practical software development experience.
 Explore AI-powered applications.
 Grow as a Software Engineer and future technology entrepreneur.
 📫 Connect With Me
-LinkedIn: https://www.linkedin.com/in/shivam-prasad-chaudhary-235739312?utm_source=share_via&utm_content=profile&utm_medium=member_android
+LinkedIn: https://www.linkedin.com/in/shivam-prasad-chaudhary-235739312/
 Portfolio: Coming soon
 
 Learning every day. Building step by step.
