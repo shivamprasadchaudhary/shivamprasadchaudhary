@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm Shivam Prasad Chaudhary 👋
 
-<!--
-**shivamprasadchaudhary/shivamprasadchaudhary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student at PDEU, India.
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer passionate about problem-solving and building practical software applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently Focusing On
+Java & Object-Oriented Programming
+Data Structures & Algorithms
+Backend and Full-Stack Development
+SQL and Database Management
+Exploring AI Integration
+🛠️ My Tech Journey
+
+I'm continuously learning, practicing and building projects to strengthen my software engineering fundamentals.
+
+🎯 Goals
+Master problem-solving with DSA.
+Build meaningful real-world software projects.
+Gain practical software development experience.
+Explore AI-powered applications.
+Grow as a Software Engineer and future technology entrepreneur.
+📫 Connect With Me
+LinkedIn: https://www.linkedin.com/in/shivam-prasad-chaudhary-235739312?utm_source=share_via&utm_content=profile&utm_medium=member_android
+Portfolio: Coming soon
+
+Learning every day. Building step by step.
